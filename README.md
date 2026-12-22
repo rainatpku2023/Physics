@@ -1,24 +1,32 @@
-# Project Title
+# 物理学课程笔记与实验报告
 
-## Description
-A brief description of your project goes here. Include the purpose of the project and what it aims to achieve.
+这里收录了我在本科阶段学习物理时整理的课堂笔记、补充推导和实验报告。笔记大多按课程章节编排。有时我也会把课上没想透的问题单独写成一篇笔记。比如，[为什么不同的拉格朗日函数能给出相同的运动方程？](./ClassicalMechanics/拉格朗日函数的不唯一性%202025.10.31.md)
 
-## Features
-- Feature 1: Description of feature 1
-- Feature 2: Description of feature 2
-- Feature 3: Description of feature 3
+## 在三门课里读格林函数
 
-## Installation
-Instructions on how to install your project. For example:
-1. Step 1: Description of step 1
-2. Step 2: Description of step 2
+如果想看看同一个数学工具在不同物理问题里怎么用，可以把下面三篇笔记连起来读。
 
-## Usage
-Instructions on how to use your project. For example:
-```bash
-# Example command
-python main.py
-```
+1. **[数学物理方法 · 格林函数](./MathematicalPhysics/第十九章%20Green函数方法%202025.12.01.md)**　从一次瞬时冲击出发，求出系统的响应，再用它求解一般外力作用下的初值问题。
+2. **[电动力学 · 格林函数法](./Electrodynamics/2-5%20格林函数法%202026.04.08.md)**　把同一个点电荷分别放在自由空间和无限大导体平板上方，比较两种情形下的电势。
+3. **[量子力学 · 路径积分](./QuantumMechanics2/第二章%20路径积分%202026.07.22.md)**　从粒子由一点传播到另一点的概率幅出发，理解传播子与格林函数的联系。
 
-## Contribution Guidelines
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
+## 课程目录
+
+| 课程 | 笔记与报告选题 |
+| --- | --- |
+| [数学物理方法](./MathematicalPhysics/) | 傅里叶变换、分离变量法、特殊函数、格林函数与变分法 |
+| [理论力学](./ClassicalMechanics/) | 理想约束、拉格朗日方程、小振动、哈密顿力学与刚体运动 |
+| [电动力学](./Electrodynamics/) | 麦克斯韦方程组、静电场与静磁场的边值问题、多极展开与辐射 |
+| [热力学与统计物理](./StatisticalPhysics/) | 热力学函数、统计系综、涨落、相变与伊辛模型 |
+| [量子力学](./QuantumMechanics/) | 波函数、算符与表象、中心力场、自旋、微扰论与量子跃迁 |
+| [量子力学进阶](./QuantumMechanics2/) | 量子力学中的相位、路径积分与量子多体理论初步 |
+| [普通物理实验](./GeneralPhysicsExperiments/) | 弦上驻波、声速测量、迈克耳孙干涉仪与光源的时间相干性 |
+| [近代物理实验](./ModernPhysicsExperiments/) | 塞曼效应、电子自旋共振、扫描隧穿显微镜与伽马射线能谱 |
+
+这些是个人学习记录，部分推导仍有待核对。若发现错误，欢迎在 [Issues](https://github.com/rainatpku2023/Physics/issues) 中指出具体章节和公式。
+
+想接着读地震波的传播或恒星的演化，可以看看我的另一个仓库[《自然地理、天文学与天体物理笔记》](https://github.com/rainatpku2023/Physical-Geography-Astronomy-and-Astrophysics)。
+
+---
+
+*本 README 使用 GPT-6.3 Astra 辅助写作。*
