@@ -20,6 +20,7 @@
 | [热力学与统计物理](./StatisticalPhysics/) | 热力学函数、统计系综、涨落、相变与伊辛模型 |
 | [量子力学](./QuantumMechanics/) | 波函数、算符与表象、中心力场、自旋、微扰论与量子跃迁 |
 | [量子力学进阶](./QuantumMechanics2/) | 量子力学中的相位、路径积分与量子多体理论初步 |
+| [量子场论](./QuantumFieldTheory/) | 标量场、路径积分、费曼图、重整化与量子电动力学（AI 协助整理） |
 | [普通物理实验](./GeneralPhysicsExperiments/) | 弦上驻波、声速测量、迈克耳孙干涉仪与光源的时间相干性 |
 | [近代物理实验](./ModernPhysicsExperiments/) | 塞曼效应、电子自旋共振、扫描隧穿显微镜与伽马射线能谱 |
 
