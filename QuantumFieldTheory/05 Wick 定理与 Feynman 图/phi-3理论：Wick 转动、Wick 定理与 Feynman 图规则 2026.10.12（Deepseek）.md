@@ -317,19 +317,19 @@ Wick 定理说：任意多个场的时间序乘积，等于所有可能收缩方
 相互作用部分为
 
 ```math
-S_{\rm int}[\phi] = \int d^4x\left[ \frac{g}{3!}\phi^3+\gamma\phi \right].
+S_{\mathrm{int}}[\phi] = \int d^4x\left[ \frac{g}{3!}\phi^3+\gamma\phi \right].
 ```
 
 配分函数为
 
 ```math
-Z[0] = \int\mathcal D\phi\, e^{-S_0[\phi]-S_{\rm int}[\phi]}.
+Z[0] = \int\mathcal D\phi\, e^{-S_0[\phi]-S_{\mathrm{int}}[\phi]}.
 ```
 
 关联函数为
 
 ```math
-\langle O\rangle = \frac1{Z[0]} \int\mathcal D\phi\, O\,e^{-S_0[\phi]-S_{\rm int}[\phi]}.
+\langle O\rangle = \frac1{Z[0]} \int\mathcal D\phi\, O\,e^{-S_0[\phi]-S_{\mathrm{int}}[\phi]}.
 ```
 
 ### 4.1 分子 $`Z[0]`$ 的级数展开
@@ -337,7 +337,7 @@ Z[0] = \int\mathcal D\phi\, e^{-S_0[\phi]-S_{\rm int}[\phi]}.
 把相互作用指数展开：
 
 ```math
-e^{-S_{\rm int}[\phi]} = \sum_{N=0}^{\infty}\frac{(-1)^N}{N!} \left[ \int d^4x\left( \frac{g}{3!}\phi^3(x)+\gamma\phi(x) \right) \right]^N.
+e^{-S_{\mathrm{int}}[\phi]} = \sum_{N=0}^{\infty}\frac{(-1)^N}{N!} \left[ \int d^4x\left( \frac{g}{3!}\phi^3(x)+\gamma\phi(x) \right) \right]^N.
 ```
 
 因此
@@ -359,13 +359,13 @@ Z[0] = \sum_{\text{所有真空图 }G} \frac1{S_G}W_G.
 分母就是同一个 $`Z[0]`$。在关联函数中，
 
 ```math
-\langle\phi(x_1)\cdots\phi(x_n)\rangle = \frac1{Z[0]} \int\mathcal D\phi\, \phi(x_1)\cdots\phi(x_n)\, e^{-S_0-S_{\rm int}}.
+\langle\phi(x_1)\cdots\phi(x_n)\rangle = \frac1{Z[0]} \int\mathcal D\phi\, \phi(x_1)\cdots\phi(x_n)\, e^{-S_0-S_{\mathrm{int}}}.
 ```
 
 分子可写为
 
 ```math
-\left\langle \phi(x_1)\cdots\phi(x_n)\, e^{-S_{\rm int}} \right\rangle_0.
+\left\langle \phi(x_1)\cdots\phi(x_n)\, e^{-S_{\mathrm{int}}} \right\rangle_0.
 ```
 
 将其级数展开：
@@ -387,19 +387,19 @@ Z[0] = \sum_{\text{所有真空图 }G} \frac1{S_G}W_G.
 设分子中某张图由两部分组成：
 
 ```math
-G=G_{\rm ext}\cup G_{\rm vac},
+G=G_{\mathrm{ext}}\cup G_{\mathrm{vac}},
 ```
 
-其中 $`G_{\rm ext}`$ 与所有外点相连，$`G_{\rm vac}`$ 是不含任何外点的真空图。由于自由场期望值对不相连部分因子化，
+其中 $`G_{\mathrm{ext}}`$ 与所有外点相连，$`G_{\mathrm{vac}}`$ 是不含任何外点的真空图。由于自由场期望值对不相连部分因子化，
 
 ```math
-\langle O_{\rm ext}O_{\rm vac}\rangle_0 = \langle O_{\rm ext}\rangle_0 \langle O_{\rm vac}\rangle_0.
+\langle O_{\mathrm{ext}}O_{\mathrm{vac}}\rangle_0 = \langle O_{\mathrm{ext}}\rangle_0 \langle O_{\mathrm{vac}}\rangle_0.
 ```
 
 积分也因子化：
 
 ```math
-\int\prod_{i\in \rm ext} d^4y_i \int\prod_{j\in \rm vac} d^4y_j = \left(\int\prod_{i\in \rm ext} d^4y_i\right) \left(\int\prod_{j\in \rm vac} d^4y_j\right).
+\int\prod_{i\in \mathrm{ext}} d^4y_i \int\prod_{j\in \mathrm{vac}} d^4y_j = \left(\int\prod_{i\in \mathrm{ext}} d^4y_i\right) \left(\int\prod_{j\in \mathrm{vac}} d^4y_j\right).
 ```
 
 因此分子中所有图的求和可写成
@@ -441,7 +441,7 @@ Z[J]=Z[0]\exp(E[J]),
 相互作用部分：
 
 ```math
-S_{\rm int} = \int d^4x\left[ \frac{g}{3!}\phi^3+\gamma\phi \right].
+S_{\mathrm{int}} = \int d^4x\left[ \frac{g}{3!}\phi^3+\gamma\phi \right].
 ```
 
 每个 $`\phi^3`$ 顶点给
@@ -663,7 +663,7 @@ S\ \text{中不含这个 }2!.
 考虑 $`\phi^3`$ 理论中的两顶点三线真空图。相互作用项为
 
 ```math
-S_{\rm int}\supset \int d^4x\,\frac{g}{3!}\phi^3(x).
+S_{\mathrm{int}}\supset \int d^4x\,\frac{g}{3!}\phi^3(x).
 ```
 
 二阶项为
@@ -759,13 +759,13 @@ S=2^3\times 3!.
 记所有连通真空图的贡献为 $`C_1,C_2,C_3,\dots`$。则所有真空图（可含多个不相连连通块）的生成函数为
 
 ```math
-Z_{\rm vac} = \prod_i\sum_{h_i=0}^\infty \frac{C_i^{h_i}}{h_i!} = \exp\left(\sum_i C_i\right) = e^{C_1+C_2+C_3+\cdots}.
+Z_{\mathrm{vac}} = \prod_i\sum_{h_i=0}^\infty \frac{C_i^{h_i}}{h_i!} = \exp\left(\sum_i C_i\right) = e^{C_1+C_2+C_3+\cdots}.
 ```
 
 其中 $`h_i!`$ 正是交换 $`h_i`$ 个相同连通块的对称因子。因此
 
 ```math
-\log Z_{\rm vac} = \sum_{\text{连通真空图}}\frac1{S_G}W_G.
+\log Z_{\mathrm{vac}} = \sum_{\text{连通真空图}}\frac1{S_G}W_G.
 ```
 
 例如

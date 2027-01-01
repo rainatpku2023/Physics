@@ -20,7 +20,7 @@
 ## 1. 约定：先固定符号，之后不混用
 
 ```math
-g_{\mu\nu}=\operatorname{diag}(-1,+1,+1,+1), \qquad p\cdot x=-Et+\mathbf p\cdot\mathbf x, \qquad E=E_{\mathbf p}=\sqrt{\mathbf p^2+m^2}.
+g_{\mu\nu}=\mathrm{diag}(-1,+1,+1,+1), \qquad p\cdot x=-Et+\mathbf p\cdot\mathbf x, \qquad E=E_{\mathbf p}=\sqrt{\mathbf p^2+m^2}.
 ```
 
 ```math
@@ -360,7 +360,7 @@ S^{\mu\nu}=-\frac i4[C^\mu,C^\nu].
 ```
 
 ```math
-\sum_{s,s'}|\bar u_{s'}(p')\Gamma u_s(p)|^2 =\operatorname{tr}\left[ (m-i\not\!p')\Gamma(m-i\not\!p)\overline\Gamma \right].
+\sum_{s,s'}|\bar u_{s'}(p')\Gamma u_s(p)|^2 =\mathrm{tr}\,\left[ (m-i\not\!p')\Gamma(m-i\not\!p)\overline\Gamma \right].
 ```
 
 若相应外腿为 $`v`$，把该腿的自旋和替换为 $`-m-i\not\!p`$。这个求和公式尚未除以初态自旋数；求非极化散射截面时通常还要做初态平均。
@@ -576,7 +576,7 @@ a_j=\frac{\chi_{2j-1}+i\chi_{2j}}2, \qquad a_j^\dagger=\frac{\chi_{2j-1}-i\chi_{
 
 这时 $`\{\gamma^\mu,\gamma^\nu\}=-2g^{\mu\nu}`$。因此它不仅涉及换基，还包括矩阵前的 $`i`$；不能在本笔记的 slash 中直接用 $`\gamma`$ 代替 $`C`$。
 
-若要与使用 $`\eta=\operatorname{diag}(+1,-1,-1,-1)=-g`$ 的常见教材整套对应，则明确另定义
+若要与使用 $`\eta=\mathrm{diag}(+1,-1,-1,-1)=-g`$ 的常见教材整套对应，则明确另定义
 
 ```math
 p_{\eta\mu}=\eta_{\mu\nu}p^\nu=-p_{g\mu}, \qquad \not\!p_{\mathrm{std}}=\gamma^\mu p_{\eta\mu} =-iR^{-1}\not\!p_C R.

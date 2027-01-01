@@ -7,7 +7,7 @@
 采用自然单位 $`\hbar=c=1`$。度规与四维动量：
 
 ```math
-\eta_{\mu\nu}=\operatorname{diag}(-1,+1,+1,+1), \qquad k^\mu=(\omega,\mathbf{k}), \qquad k_\mu=(-\omega,\mathbf{k}),
+\eta_{\mu\nu}=\mathrm{diag}(-1,+1,+1,+1), \qquad k^\mu=(\omega,\mathbf{k}), \qquad k_\mu=(-\omega,\mathbf{k}),
 ```
 
 ```math
@@ -317,10 +317,10 @@ $`\xi_0,\xi_1,\xi_2,\xi_3`$ 是待定系数。
 比较 $`I,C^0,C^1C^2C^3,C^5`$ 的系数，得到
 
 ```math
-\boxed{ \xi_1=i\xi_0\operatorname{sgn}(k^0), \qquad \xi_3=i\xi_2\operatorname{sgn}(k^0). }
+\boxed{ \xi_1=i\xi_0\mathrm{sgn}(k^0), \qquad \xi_3=i\xi_2\mathrm{sgn}(k^0). }
 ```
 
-**化简理由**：$`C^0`$ 与 $`C^5`$ 反对易，与 $`C^1C^2C^3`$ 的乘积给出 $`C^5`$；代入后四个基矩阵的系数分别必须为零。$`\operatorname{sgn}(k^0)`$ 来自正、负能壳上 $`ik_0C^0`$ 的符号。
+**化简理由**：$`C^0`$ 与 $`C^5`$ 反对易，与 $`C^1C^2C^3`$ 的乘积给出 $`C^5`$；代入后四个基矩阵的系数分别必须为零。$`\mathrm{sgn}(k^0)`$ 来自正、负能壳上 $`ik_0C^0`$ 的符号。
 
 ### 3.4 Hermiticity 进一步限制
 
@@ -333,7 +333,7 @@ $`\xi_0,\xi_1,\xi_2,\xi_3`$ 是待定系数。
 结合
 
 ```math
-\xi_3=i\xi_2\operatorname{sgn}(k^0),
+\xi_3=i\xi_2\mathrm{sgn}(k^0),
 ```
 
 可知 $`\xi_2`$ 必须为零；否则 $`\xi_3`$ 的虚部条件矛盾。因此
@@ -342,7 +342,7 @@ $`\xi_0,\xi_1,\xi_2,\xi_3`$ 是待定系数。
 \boxed{\xi_2=\xi_3=0.}
 ```
 
-只剩下 $`\xi_0`$ 与 $`\xi_1`$，且 $`\xi_1=i\xi_0\operatorname{sgn}(k^0)`$。
+只剩下 $`\xi_0`$ 与 $`\xi_1`$，且 $`\xi_1=i\xi_0\mathrm{sgn}(k^0)`$。
 
 ### 3.5 正、负能壳
 
@@ -355,7 +355,7 @@ $`\xi_0,\xi_1,\xi_2,\xi_3`$ 是待定系数。
 则
 
 ```math
-\xi_1=i\xi_0\operatorname{sgn}(k^0) = \begin{cases} i\alpha, & k^0=+m,\\ -i\beta, & k^0=-m. \end{cases}
+\xi_1=i\xi_0\mathrm{sgn}(k^0) = \begin{cases} i\alpha, & k^0=+m,\\ -i\beta, & k^0=-m. \end{cases}
 ```
 
 因此
@@ -407,7 +407,7 @@ I(x)\equiv\int\widetilde{dp}\,e^{ipx} =\frac{m}{4\pi^2} \frac{K_1\!\left(m\sqrt{
 再定义
 
 ```math
-\boxed{I_2(x)\equiv-\operatorname{Im}I(x).}
+\boxed{I_2(x)\equiv-\mathrm{Im}\,I(x).}
 ```
 
 $`I_2(x)`$ 在 $`x^2\le0`$ 时非零，且
@@ -422,7 +422,7 @@ I_2(-x)=-I_2(x).
 \boxed{ f(x) =-\frac{2\alpha}{m} \frac{\partial I_2(x)}{\partial x^\mu} C^\mu C^0 +2\alpha I_2(x)C^0. }
 ```
 
-**化简理由**：$`\delta(k^2+m^2)`$ 把 $`k^0`$ 积分固定到 $`\pm\omega_{\mathbf{k}}`$；$`\theta(k^0)`$ 与 $`\theta(-k^0)`$ 分别给出 $`I(x)`$ 与 $`I(-x)`$。利用 $`I_2=-\operatorname{Im}I`$ 和 $`I(-x)=I^*(x)`$，虚部组合成 $`I_2`$ 与 $`\partial I_2`$。
+**化简理由**：$`\delta(k^2+m^2)`$ 把 $`k^0`$ 积分固定到 $`\pm\omega_{\mathbf{k}}`$；$`\theta(k^0)`$ 与 $`\theta(-k^0)`$ 分别给出 $`I(x)`$ 与 $`I(-x)`$。利用 $`I_2=-\mathrm{Im}\,I`$ 和 $`I(-x)=I^*(x)`$，虚部组合成 $`I_2`$ 与 $`\partial I_2`$。
 
 ### 4.3 类空间隔上 f(x)=0
 
@@ -447,7 +447,7 @@ f(x) =i(\beta-\alpha) \left[ \frac{1}{m}\frac{\partial I(x)}{\partial x^\mu}C^\m
 于是
 
 ```math
-\boxed{ \tilde f(k) =\frac{\alpha}{m}2\pi\delta(k^2+m^2) \operatorname{sgn}(k^0) \left(k\!\!\!/+im\right)C^0, }
+\boxed{ \tilde f(k) =\frac{\alpha}{m}2\pi\delta(k^2+m^2) \mathrm{sgn}(k^0) \left(k\!\!\!/+im\right)C^0, }
 ```
 
 **符号说明**：若把 $`C^0`$ 整体变号，则 $`K=k_\mu C^\mu`$ 中含 $`C^0`$ 的部分变号，上式应同时把 $`K+im`$ 换成 $`K-im`$，或整体乘 $`-1`$。这不影响 $`f(x)`$、等时反对易关系和 Hamiltonian 等物理结果。

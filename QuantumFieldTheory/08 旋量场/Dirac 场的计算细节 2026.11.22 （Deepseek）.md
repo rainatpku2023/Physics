@@ -344,10 +344,10 @@ B(\alpha)=e^{i\alpha c}B.
 **证明（级数法）**：
 
 ```math
-e^{i\alpha A}B e^{-i\alpha A} =\sum_{n=0}^\infty\frac{(i\alpha)^n}{n!} \operatorname{ad}_A^n(B).
+e^{i\alpha A}B e^{-i\alpha A} =\sum_{n=0}^\infty\frac{(i\alpha)^n}{n!} \mathrm{ad}_A^n(B).
 ```
 
-若 $`[A,B]=cB`$，则 $`\operatorname{ad}_A^n(B)=c^nB`$，于是
+若 $`[A,B]=cB`$，则 $`\mathrm{ad}_A^n(B)=c^nB`$，于是
 
 ```math
 \sum_{n=0}^\infty\frac{(i\alpha)^n}{n!}c^nB =e^{i\alpha c}B.

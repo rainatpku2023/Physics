@@ -235,7 +235,7 @@ e^{-S_E[\phi]/\hbar}
 热力学中的正则系综配分函数为
 
 ```math
-Z(\beta)=\operatorname{Tr}e^{-\beta\hat H}.
+Z(\beta)=\mathrm{Tr}\,e^{-\beta\hat H}.
 ```
 
 量子力学中的时间演化算符为

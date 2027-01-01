@@ -9,7 +9,7 @@
 本课程沿用 Majorana 基下的实矩阵 $`C^\mu`$：
 
 ```math
-\frac12\{C^\mu,C^\nu\}=\eta^{\mu\nu}I, \qquad \eta_{\mu\nu}=\operatorname{diag}(-1,+1,+1,+1).
+\frac12\{C^\mu,C^\nu\}=\eta^{\mu\nu}I, \qquad \eta_{\mu\nu}=\mathrm{diag}(-1,+1,+1,+1).
 ```
 
 为简写，定义

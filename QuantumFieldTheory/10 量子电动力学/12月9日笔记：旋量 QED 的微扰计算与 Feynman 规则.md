@@ -7,7 +7,7 @@
 沿用课堂的度规与 Clifford 矩阵：
 
 ```math
-g_{\mu\nu}=\operatorname{diag}(-1,+1,+1,+1), \qquad \{C^\mu,C^\nu\}=2g^{\mu\nu}\mathbf 1.
+g_{\mu\nu}=\mathrm{diag}(-1,+1,+1,+1), \qquad \{C^\mu,C^\nu\}=2g^{\mu\nu}\mathbf 1.
 ```
 
 ```math
@@ -867,7 +867,7 @@ N_0=2,\quad N_1=1,\quad N_3=1, \qquad N_2=1-2+1=0.
 每个闭合圈中的旋量指标作循环收缩，形成矩阵迹。例如一个含两个光子顶点的闭合费米圈，其旋量部分具有结构
 
 ```math
--\operatorname{tr}\left[ ieC^\mu\widehat S(k)ieC^\nu\widehat S(k+q) \right],
+-\mathrm{tr}\,\left[ ieC^\mu\widehat S(k)ieC^\nu\widehat S(k+q) \right],
 ```
 
 其中动量需按所选流向一致定义，完整图还要计入圈积分及其他线因子。

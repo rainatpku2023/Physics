@@ -111,7 +111,7 @@ fermion permutation
 每个闭合费米子圈给
 
 ```math
-(-1)\times\operatorname{tr}(\cdots).
+(-1)\times\mathrm{tr}(\cdots).
 ```
 
 闭合圈来自把 $`\bar\Psi`$ 从左边移到右边，多出的 $`(-1)^{2n+1}=-1`$。
@@ -325,7 +325,7 @@ fermion permutation
 每个闭合费米子圈给
 
 ```math
-(-1)\operatorname{tr}(\cdots).
+(-1)\mathrm{tr}(\cdots).
 ```
 
 如果闭合圈含奇数个顶点，称为 odd-fermion-loop。它不是“每个图各自为零”，而是与“箭头反向”的伴随图大小相等、符号相反：
@@ -345,13 +345,13 @@ odd fermion loop
 设圈有 $`n`$ 个顶点，记
 
 ```math
-X=\operatorname{tr}\left[ C^{\mu_1}(m-i\not p_1) C^{\mu_2}(m-i\not p_2) \cdots C^{\mu_n}(m-i\not p_n) \right].
+X=\mathrm{tr}\,\left[ C^{\mu_1}(m-i\not p_1) C^{\mu_2}(m-i\not p_2) \cdots C^{\mu_n}(m-i\not p_n) \right].
 ```
 
 把箭头反向，等价于把 $`i\not p_j\to -i\not p_j`$，并把矩阵乘积的顺序反过来：
 
 ```math
-Y=\operatorname{tr}\left[ C^{\mu_n}(m+i\not p_n) \cdots C^{\mu_2}(m+i\not p_2) C^{\mu_1}(m+i\not p_1) \right].
+Y=\mathrm{tr}\,\left[ C^{\mu_n}(m+i\not p_n) \cdots C^{\mu_2}(m+i\not p_2) C^{\mu_1}(m+i\not p_1) \right].
 ```
 
 利用
@@ -383,7 +383,7 @@ single-photon tadpole
 这个图只有**一条外光子线**，是一个单圈 tadpole，不是光子自能。它也是奇费米子圈，因此为零。计算也验证：
 
 ```math
-\langle0|A_\mu(x)|0\rangle \propto \int d^4y\,\Delta_{\mu\nu}(x-y) \operatorname{tr}\left[C^\nu S(y-y)\right].
+\langle0|A_\mu(x)|0\rangle \propto \int d^4y\,\Delta_{\mu\nu}(x-y) \mathrm{tr}\,\left[C^\nu S(y-y)\right].
 ```
 
 费米子传播子
@@ -395,7 +395,7 @@ S(y-y) = \int\frac{-i d^4q}{(2\pi)^4} \frac{m-i\not q}{q^2+m^2-i\epsilon}.
 其 trace 是
 
 ```math
-\operatorname{tr}\left[C^\nu(m-i\not q)\right] = -4i q^\nu.
+\mathrm{tr}\,\left[C^\nu(m-i\not q)\right] = -4i q^\nu.
 ```
 
 于是
@@ -423,7 +423,7 @@ S(y-y) = \int\frac{-i d^4q}{(2\pi)^4} \frac{m-i\not q}{q^2+m^2-i\epsilon}.
 注意：图中的圆圈是**费米子圈**，不是 $`\Pi^{\mu\nu}`$。$`\Pi^{\mu\nu}(k)`$ 是整张 1PI 图（去掉外腿）的振幅。
 
 ```math
-\boxed{ \Pi^{\mu\nu}(k) = (-1) \int\frac{-i\,d^4l}{(2\pi)^4} \operatorname{tr} \left[ i\hat S(l+k) ieC^\mu i\hat S(l) ieC^\nu \right] + O(e^4). }
+\boxed{ \Pi^{\mu\nu}(k) = (-1) \int\frac{-i\,d^4l}{(2\pi)^4} \mathrm{tr}\, \left[ i\hat S(l+k) ieC^\mu i\hat S(l) ieC^\nu \right] + O(e^4). }
 ```
 
 前面的 $`(-1)`$ 来自闭合费米子圈。外光子动量 $`k`$ 从左边流入、右边流出；圈动量是 $`l`$ 和 $`l+k`$。
@@ -567,7 +567,7 @@ QED 中只有三类基本的 UV 发散图：
 ## 24. 积分表示
 
 ```math
-\Pi^{\mu\nu}(k) = (-1) \int\frac{-i\,d^4l}{(2\pi)^4} \operatorname{tr} \left[ \hat S(l+k) ieC^\mu \hat S(l) ieC^\nu \right] + O(e^4).
+\Pi^{\mu\nu}(k) = (-1) \int\frac{-i\,d^4l}{(2\pi)^4} \mathrm{tr}\, \left[ \hat S(l+k) ieC^\mu \hat S(l) ieC^\nu \right] + O(e^4).
 ```
 
 代入
@@ -579,7 +579,7 @@ QED 中只有三类基本的 UV 发散图：
 得到
 
 ```math
-\Pi^{\mu\nu}(k) = \frac{e^2}{(2\pi)^4} \int(-i d^4l) \operatorname{tr} \left[ \frac{m-i(\not l+\not k)}{(l+k)^2+m^2} C^\mu \frac{m-i\not l}{l^2+m^2} C^\nu \right] + O(e^4).
+\Pi^{\mu\nu}(k) = \frac{e^2}{(2\pi)^4} \int(-i d^4l) \mathrm{tr}\, \left[ \frac{m-i(\not l+\not k)}{(l+k)^2+m^2} C^\mu \frac{m-i\not l}{l^2+m^2} C^\nu \right] + O(e^4).
 ```
 
 ## 25. Wick 转动
@@ -605,7 +605,7 @@ k^4=ik^0, \qquad l^4=il^0, \qquad C^4=iC^0.
 并且
 
 ```math
-\frac12\{C^i,C^j\}=\delta^{ij}, \qquad \operatorname{tr}(C^iC^j)=4\delta^{ij}, \qquad 1\le i,j\le4.
+\frac12\{C^i,C^j\}=\delta^{ij}, \qquad \mathrm{tr}(C^iC^j)=4\delta^{ij}, \qquad 1\le i,j\le4.
 ```
 
 ## 26. Feynman 参数化
@@ -613,7 +613,7 @@ k^4=ik^0, \qquad l^4=il^0, \qquad C^4=iC^0.
 完成 Wick 转动后，
 
 ```math
-\Pi^{ij}(k) = \frac{e^2}{(2\pi)^4} \int d^4l_E\, \operatorname{tr} \left[ \frac{m-i(\not l+\not k)}{(l+k)^2+m^2} C^i \frac{m-i\not l}{l^2+m^2} C^j \right].
+\Pi^{ij}(k) = \frac{e^2}{(2\pi)^4} \int d^4l_E\, \mathrm{tr}\, \left[ \frac{m-i(\not l+\not k)}{(l+k)^2+m^2} C^i \frac{m-i\not l}{l^2+m^2} C^j \right].
 ```
 
 用 Feynman 参数化：
@@ -644,7 +644,7 @@ k^4=ik^0, \qquad l^4=il^0, \qquad C^4=iC^0.
 
 3. $`e^-e^+\to\gamma\gamma`$ 的树图由 $`t`$-channel 和 $`u`$-channel 组成，反粒子外线标 $`-p_2`$；
 
-4. 外费米子置换给 $`(-1)^P`$，闭合费米子圈给 $`(-1)\operatorname{tr}`$；
+4. 外费米子置换给 $`(-1)^P`$，闭合费米子圈给 $`(-1)\mathrm{tr}`$；
 
 5. 奇费米子圈为零或相消；
 

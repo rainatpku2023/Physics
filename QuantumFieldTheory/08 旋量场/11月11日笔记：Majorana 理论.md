@@ -7,7 +7,7 @@
 采用自然单位 $`\hbar=c=1`$。度规、四维坐标与动量取
 
 ```math
-\eta_{\mu\nu}=\eta^{\mu\nu}=\operatorname{diag}(-1,+1,+1,+1),
+\eta_{\mu\nu}=\eta^{\mu\nu}=\mathrm{diag}(-1,+1,+1,+1),
 ```
 
 ```math
@@ -391,7 +391,7 @@ S^{\rho\sigma}-S'^{\rho\sigma}=bI.
 再取
 
 ```math
-\operatorname{Tr}S^{\rho\sigma}=0,
+\mathrm{Tr}\,S^{\rho\sigma}=0,
 ```
 
 便得到 $`b=0`$。因此

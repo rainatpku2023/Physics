@@ -30,7 +30,7 @@ f^{\mu\nu\rho\sigma}(x) =\int\frac{d^4k}{(2\pi)^4} e^{ikx}\tilde f^{\mu\nu\rho\s
 记
 
 ```math
-S(x)\equiv\operatorname{sgn}(x^0)\delta(x^2).
+S(x)\equiv\mathrm{sgn}(x^0)\delta(x^2).
 ```
 
 ---
@@ -182,7 +182,7 @@ U(\Lambda)^{-1}F^{\mu\nu}(x)U(\Lambda) =\Lambda^\mu{}_{\alpha}\Lambda^\nu{}_{\be
 宇称矩阵：
 
 ```math
-P^\mu{}_\nu=\operatorname{diag}(+1,-1,-1,-1)^\mu{}_\nu.
+P^\mu{}_\nu=\mathrm{diag}(+1,-1,-1,-1)^\mu{}_\nu.
 ```
 
 电场是极矢量，磁场是轴矢量：
@@ -452,7 +452,7 @@ a=b=\frac12, \qquad c=d=-\frac12.
 ### 5.1 S(x) 的坐标表示
 
 ```math
-S(x)=\operatorname{sgn}(x^0)\delta(x^2).
+S(x)=\mathrm{sgn}(x^0)\delta(x^2).
 ```
 
 在 $`-+++`$ 下，
@@ -562,15 +562,15 @@ S(0,\vec x) =\frac{1}{2r}\left[\delta(-r)-\delta(r)\right]=0.
 主笔记中把整体 $`2\pi`$ 因子吸收后，写成
 
 ```math
-\boxed{ \operatorname{sgn}(x^0)\partial^0\partial^0\delta(x^2)\to0, }
+\boxed{ \mathrm{sgn}(x^0)\partial^0\partial^0\delta(x^2)\to0, }
 ```
 
 ```math
-\boxed{ \operatorname{sgn}(x^0)\partial^0\partial^i\delta(x^2) \to-2\pi\partial^i\delta^3(\vec x), }
+\boxed{ \mathrm{sgn}(x^0)\partial^0\partial^i\delta(x^2) \to-2\pi\partial^i\delta^3(\vec x), }
 ```
 
 ```math
-\boxed{ \operatorname{sgn}(x^0)\partial^i\partial^j\delta(x^2)\to0. }
+\boxed{ \mathrm{sgn}(x^0)\partial^i\partial^j\delta(x^2)\to0. }
 ```
 
 ---

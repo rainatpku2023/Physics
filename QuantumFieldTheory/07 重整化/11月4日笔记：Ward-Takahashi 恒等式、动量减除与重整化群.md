@@ -249,7 +249,7 @@ f(r)=\int_0^1dx\,\frac{2[x(1-x)]^2}{r^2+x(1-x)},\qquad h(r)=\int dF_3\,\frac{Q}{
 原稿的 $`f`$ 还写成
 
 ```math
-f(r)=\frac13-2r^2+ \frac{8r^4}{\sqrt{1+4r^2}} \operatorname{arsinh}\frac1{2r}.
+f(r)=\frac13-2r^2+ \frac{8r^4}{\sqrt{1+4r^2}} \mathrm{arsinh}\,\frac1{2r}.
 ```
 
 积分式也可由 $`2u^2/(u+r^2)=2u-2r^2+2r^4/(u+r^2)`$ 推出。由自能减除式，在固定参数的一圈显式求导中有

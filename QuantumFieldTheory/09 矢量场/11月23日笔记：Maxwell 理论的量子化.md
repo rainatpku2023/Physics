@@ -129,7 +129,7 @@ U(\Lambda)^{-1}F^{\mu\nu}(x)U(\Lambda) =\Lambda^\mu{}_\alpha\Lambda^\nu{}_\beta 
 宇称变换矩阵：
 
 ```math
-P^\mu{}_\nu= \operatorname{diag}(+1,-1,-1,-1)^\mu{}_\nu.
+P^\mu{}_\nu= \mathrm{diag}(+1,-1,-1,-1)^\mu{}_\nu.
 ```
 
 电场是极矢量，磁场是轴矢量：
@@ -277,7 +277,7 @@ k^2\tilde f^{\mu\nu\rho\sigma}(k)=0.
 于是
 
 ```math
-\boxed{ \tilde f^{\mu\nu\rho\sigma}(k) = u\,T^{\mu\nu\rho\sigma}(k) \operatorname{sgn}(k^0)2\pi\delta(k^2). }
+\boxed{ \tilde f^{\mu\nu\rho\sigma}(k) = u\,T^{\mu\nu\rho\sigma}(k) \mathrm{sgn}(k^0)2\pi\delta(k^2). }
 ```
 
 ### 2.4 坐标空间的最终形式
@@ -285,7 +285,7 @@ k^2\tilde f^{\mu\nu\rho\sigma}(k)=0.
 对 $`\tilde f`$ 作 Fourier 逆变换，得到
 
 ```math
-\boxed{ f^{\mu\nu\rho\sigma}(x) = \frac{iu}{2\pi}\operatorname{sgn}(x^0) \Big( g^{\mu\rho}\partial^\nu\partial^\sigma -g^{\mu\sigma}\partial^\nu\partial^\rho -g^{\nu\rho}\partial^\mu\partial^\sigma +g^{\nu\sigma}\partial^\mu\partial^\rho \Big) \delta(x^2). }
+\boxed{ f^{\mu\nu\rho\sigma}(x) = \frac{iu}{2\pi}\mathrm{sgn}(x^0) \Big( g^{\mu\rho}\partial^\nu\partial^\sigma -g^{\mu\sigma}\partial^\nu\partial^\rho -g^{\nu\rho}\partial^\mu\partial^\sigma +g^{\nu\sigma}\partial^\mu\partial^\rho \Big) \delta(x^2). }
 ```
 
 这就是电磁场的 Pauli–Jordan 对易函数。
@@ -357,15 +357,15 @@ F^{\rho\sigma}F^{\mu\nu} -\sigma F^{\mu\nu}F^{\rho\sigma} = -F^{\mu\nu}F^{\rho\s
 **化简依据**：
 
 ```math
-\operatorname{sgn}(x^0)\partial^0\partial^0\delta(x^2) \to0,
+\mathrm{sgn}(x^0)\partial^0\partial^0\delta(x^2) \to0,
 ```
 
 ```math
-\operatorname{sgn}(x^0)\partial^0\partial^i\delta(x^2) \to-2\pi\partial^i\delta^3(\vec x),
+\mathrm{sgn}(x^0)\partial^0\partial^i\delta(x^2) \to-2\pi\partial^i\delta^3(\vec x),
 ```
 
 ```math
-\operatorname{sgn}(x^0)\partial^i\partial^j\delta(x^2) \to0.
+\mathrm{sgn}(x^0)\partial^i\partial^j\delta(x^2) \to0.
 ```
 
 ---
@@ -537,7 +537,7 @@ $`F^{\mu\nu}`$ 有 6 个独立分量。自由 Maxwell 方程给出约束：
 3. Fourier 变换后 $`\tilde f`$ 的支撑在光锥 $`k^2=0`$ 上；旋转不变性、宇称和类空条件把 $`f`$ 化为
 
 ```math
-f^{\mu\nu\rho\sigma}(x) =\frac{iu}{2\pi}\operatorname{sgn}(x^0) \big( g^{\mu\rho}\partial^\nu\partial^\sigma -g^{\mu\sigma}\partial^\nu\partial^\rho -g^{\nu\rho}\partial^\mu\partial^\sigma +g^{\nu\sigma}\partial^\mu\partial^\rho \big)\delta(x^2).
+f^{\mu\nu\rho\sigma}(x) =\frac{iu}{2\pi}\mathrm{sgn}(x^0) \big( g^{\mu\rho}\partial^\nu\partial^\sigma -g^{\mu\sigma}\partial^\nu\partial^\rho -g^{\nu\rho}\partial^\mu\partial^\sigma +g^{\nu\sigma}\partial^\mu\partial^\rho \big)\delta(x^2).
 ```
 
 4. 由 $`f^{\rho\sigma\mu\nu}(-x)=-f^{\mu\nu\rho\sigma}(x)`$ 可知 $`\sigma=1`$：电磁场是玻色场，用对易子量子化。

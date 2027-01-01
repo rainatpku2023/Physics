@@ -122,7 +122,7 @@ S_E\simeq \sum_{\nu>0}\frac{\triangle\nu}{2\pi}\left(\nu^2+\omega_0^2\right)|\ti
 
 现在考虑 Minkowski 时间中的场算符二点函数。为了区分 Wick rotation 前后，下面约定：Minkowski 时间中的算符写作 $`\hat\varphi(t)`$，Wick rotation 后的欧氏变量写作 $`\phi(\tau)`$；如果强调欧氏理论中的算符，也写作 $`\hat\phi(\tau)`$。经典路径积分变量不加 hat。
 
-先令 $`t`$ 有一个很小的负虚部，即 $`\operatorname{Im}t<0`$。如果 $`t`$ 是纯虚数，并且 $`\operatorname{Im}t<0`$，可写为
+先令 $`t`$ 有一个很小的负虚部，即 $`\mathrm{Im}\,t<0`$。如果 $`t`$ 是纯虚数，并且 $`\mathrm{Im}\,t<0`$，可写为
 
 ```math
 \tau=i t>0.
@@ -137,7 +137,7 @@ S_E\simeq \sum_{\nu>0}\frac{\triangle\nu}{2\pi}\left(\nu^2+\omega_0^2\right)|\ti
 解析延拓后变成
 
 ```math
-\langle0|\hat\varphi(t)\hat\varphi(0)|0\rangle =\frac{1}{2\omega_0}e^{-i\omega_0 t},\qquad \operatorname{Im}t<0.
+\langle0|\hat\varphi(t)\hat\varphi(0)|0\rangle =\frac{1}{2\omega_0}e^{-i\omega_0 t},\qquad \mathrm{Im}\,t<0.
 ```
 
 如果把算符顺序反过来，利用时间平移不变性
@@ -177,7 +177,7 @@ S_E\simeq \sum_{\nu>0}\frac{\triangle\nu}{2\pi}\left(\nu^2+\omega_0^2\right)|\ti
 通常实时间排序为
 
 ```math
-T\hat\varphi(t_1)\hat\varphi(t_2)= \begin{cases} \hat\varphi(t_1)\hat\varphi(t_2), & \operatorname{Re}t_1>\operatorname{Re}t_2,\\ \hat\varphi(t_2)\hat\varphi(t_1), & \operatorname{Re}t_1<\operatorname{Re}t_2. \end{cases}
+T\hat\varphi(t_1)\hat\varphi(t_2)= \begin{cases} \hat\varphi(t_1)\hat\varphi(t_2), & \mathrm{Re}\,t_1>\mathrm{Re}\,t_2,\\ \hat\varphi(t_2)\hat\varphi(t_1), & \mathrm{Re}\,t_1<\mathrm{Re}\,t_2. \end{cases}
 ```
 
 在 Wick rotation 的复时间轮廓上，更准确的说法是：沿着轮廓从初态端到末态端排列算符；当轮廓选成从第二象限到第四象限的斜线时，这个轮廓排序可以解析延拓为 Feynman 的时间排序。
@@ -402,7 +402,7 @@ A=\langle 1|e^{-iH(t_+-t_1)}F_1(0)e^{-iH(t_1-t_2)}F_2(0) \cdots F_N(0)e^{-iH(t_N
 B=\langle 1|e^{-iH(t_+-t_-)}|2\rangle.
 ```
 
-当端点沿复时间方向取到无穷远，即一端 $`\operatorname{Im}t\to +\infty`$，另一端 $`\operatorname{Im}t\to -\infty`$ 时，初末态中非真空能级会被指数压低，最后只剩真空贡献。因此端点波函数的具体形式在比值中不再重要。
+当端点沿复时间方向取到无穷远，即一端 $`\mathrm{Im}\,t\to +\infty`$，另一端 $`\mathrm{Im}\,t\to -\infty`$ 时，初末态中非真空能级会被指数压低，最后只剩真空贡献。因此端点波函数的具体形式在比值中不再重要。
 
 ### 5.1 插入位置完备基
 

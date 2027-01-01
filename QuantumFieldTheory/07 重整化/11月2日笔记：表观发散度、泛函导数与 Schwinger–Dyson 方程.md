@@ -4,7 +4,7 @@
 
 ## 1. 约定与高点 1PI 顶角
 
-度规为 $`\eta=\operatorname{diag}(-,+,\ldots,+)`$，因此 $`k^2=-(k^0)^2+\mathbf k^2`$。一般标量理论为
+度规为 $`\eta=\mathrm{diag}(-,+,\ldots,+)`$，因此 $`k^2=-(k^0)^2+\mathbf k^2`$。一般标量理论为
 
 ```math
 \mathcal L=-\frac12\partial_\mu\phi\partial^\mu\phi-\frac12m^2\phi^2 +\sum_{n\ge3}\frac{g_n}{n!}\phi^n.

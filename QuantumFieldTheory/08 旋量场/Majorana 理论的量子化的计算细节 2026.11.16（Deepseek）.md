@@ -8,7 +8,7 @@
 度规与四维动量：
 
 ```math
-\eta_{\mu\nu}=\operatorname{diag}(-1,+1,+1,+1), \qquad k^\mu=(\omega,\mathbf{k}), \qquad k_\mu=(-\omega,\mathbf{k}),
+\eta_{\mu\nu}=\mathrm{diag}(-1,+1,+1,+1), \qquad k^\mu=(\omega,\mathbf{k}), \qquad k_\mu=(-\omega,\mathbf{k}),
 ```
 
 ```math
@@ -220,7 +220,7 @@ I(t,\mathbf{x}) =\int\frac{d^3p}{(2\pi)^3\,2\omega_{\mathbf{p}}} e^{-i\omega_{\m
 定义
 
 ```math
-I_2(x)=-\operatorname{Im}I(x).
+I_2(x)=-\mathrm{Im}\,I(x).
 ```
 
 ### 2.2 等时值 I2(0,x)=0
@@ -248,7 +248,7 @@ I(0,\mathbf{x})=F(|\mathbf{x}|)\in\mathbb{R}.
 所以
 
 ```math
-\boxed{I_2(0,\mathbf{x})=-\operatorname{Im}I(0,\mathbf{x})=0.}
+\boxed{I_2(0,\mathbf{x})=-\mathrm{Im}\,I(0,\mathbf{x})=0.}
 ```
 
 **说明**：$`x=0`$ 处 $`I(0,\mathbf{0})`$ 本身发散，但发散部分是实的，虚部仍为零；作为分布，$`I_2(0,\mathbf{x})=0`$。
@@ -264,7 +264,7 @@ I(0,\mathbf{x})=F(|\mathbf{x}|)\in\mathbb{R}.
 因此
 
 ```math
-\boxed{ \partial_i I_2(0,\mathbf{x}) =-\operatorname{Im}\partial_i I(0,\mathbf{x})=0. }
+\boxed{ \partial_i I_2(0,\mathbf{x}) =-\mathrm{Im}\,\partial_i I(0,\mathbf{x})=0. }
 ```
 
 **说明**：在 $`x=0`$ 处，$`F(|\mathbf{x}|)`$ 只依赖于 $`r=|\mathbf{x}|`$，其梯度正比于 $`\mathbf{x}`$，作为分布是奇函数，积分为零；不会出现 $`\delta^3(\mathbf{x})`$。
@@ -286,7 +286,7 @@ I(0,\mathbf{x})=F(|\mathbf{x}|)\in\mathbb{R}.
 因此
 
 ```math
-\begin{aligned} \partial_t I_2(0,\mathbf{x}) &=-\operatorname{Im}\partial_t I(0,\mathbf{x})\\ &=-\operatorname{Im}\left(-\frac{i}{2}\delta^3(\mathbf{x})\right)\\ &=+\frac12\delta^3(\mathbf{x}). \end{aligned}
+\begin{aligned} \partial_t I_2(0,\mathbf{x}) &=-\mathrm{Im}\,\partial_t I(0,\mathbf{x})\\ &=-\mathrm{Im}\,\left(-\frac{i}{2}\delta^3(\mathbf{x})\right)\\ &=+\frac12\delta^3(\mathbf{x}). \end{aligned}
 ```
 
 **符号检查**：$`-i/2`$ 的虚部是 $`-1/2`$；外面再乘一个负号，得到 $`+1/2`$。

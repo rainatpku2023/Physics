@@ -6,7 +6,7 @@
 
 ## 1. 相互作用理论与路径积分的回顾
 
-沿用之前的度规 $`\eta_{\mu\nu}=\operatorname{diag}(-,+,+,+)`$，所以 $`k^2=-(k^0)^2+\mathbf k^2`$。Minkowski 场算符记为 $`\hat\varphi`$，路径积分中的普通数值场不加帽子；Wick 转动后的场记为 $`\phi`$。
+沿用之前的度规 $`\eta_{\mu\nu}=\mathrm{diag}(-,+,+,+)`$，所以 $`k^2=-(k^0)^2+\mathbf k^2`$。Minkowski 场算符记为 $`\hat\varphi`$，路径积分中的普通数值场不加帽子；Wick 转动后的场记为 $`\phi`$。
 
 考虑带线性项的实标量 $`\varphi^3`$ 理论：
 
@@ -133,10 +133,10 @@ S_\Gamma=\frac{n_g!n_\gamma!(3!)^{n_g}}{M_\Gamma}.
 对于本节的无向标量多重图，也可把它写成
 
 ```math
-S_\Gamma =|\operatorname{Aut}_v\Gamma| \prod_{a<b}m_{ab}! \prod_a2^{\ell_a}\ell_a!.
+S_\Gamma =|\mathrm{Aut}_v\Gamma| \prod_{a<b}m_{ab}! \prod_a2^{\ell_a}\ell_a!.
 ```
 
-这里 $`m_{ab}`$ 是 $`a,b`$ 间平行线的条数，$`\ell_a`$ 是 $`a`$ 上的自环条数，$`\operatorname{Aut}_v`$ 表示保留顶点类型及外点标签的顶点置换群。此式也解释了为什么“翻转一个 tadpole”产生因子 $`2`$。
+这里 $`m_{ab}`$ 是 $`a,b`$ 间平行线的条数，$`\ell_a`$ 是 $`a`$ 上的自环条数，$`\mathrm{Aut}_v`$ 表示保留顶点类型及外点标签的顶点置换群。此式也解释了为什么“翻转一个 tadpole”产生因子 $`2`$。
 
 ### 2.3 两个三次顶点的复习
 

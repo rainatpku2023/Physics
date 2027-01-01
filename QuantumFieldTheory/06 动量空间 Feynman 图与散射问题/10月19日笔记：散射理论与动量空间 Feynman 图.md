@@ -7,7 +7,7 @@
 采用自然单位 $`\hbar=c=1`$，度规为
 
 ```math
-\eta_{\mu\nu}=\operatorname{diag}(-,+,+,+),\qquad k\cdot x=-k^0x^0+\mathbf k\cdot\mathbf x.
+\eta_{\mu\nu}=\mathrm{diag}(-,+,+,+),\qquad k\cdot x=-k^0x^0+\mathbf k\cdot\mathbf x.
 ```
 
 实标量场的 Lagrangian 为
@@ -133,7 +133,7 @@ N_{2+2+2}=\frac1{3!}\binom62\binom42\binom22=15.
 考虑两粒子散射
 
 ```math
-|i\rangle=|\mathbf k_1,\mathbf k_2\rangle_{\rm in},\qquad |f\rangle=|\mathbf k'_1,\mathbf k'_2\rangle_{\rm out}.
+|i\rangle=|\mathbf k_1,\mathbf k_2\rangle_{\mathrm{in}},\qquad |f\rangle=|\mathbf k'_1,\mathbf k'_2\rangle_{\mathrm{out}}.
 ```
 
 先讨论真正发生动量转移、排除单纯直通或交换支撑的矩阵元。完整 $`S`$ 矩阵还包含单位算符部分；下文的 $`\mathcal A_{fi}`$ 表示连通散射部分。
@@ -169,7 +169,7 @@ i\int d^4x\,e^{\pm ikx}(m^2-\partial_x^2)\Delta(x-y) =e^{\pm iky}.
 将第 3 节的四点函数代入 LSZ，并令 $`x_3=x'_1,x_4=x'_2`$：
 
 ```math
-\begin{aligned} \mathcal A_{fi}^{\rm tree} ={}&g^2\int(i\,d^4y)(i\,d^4z)\,\Delta(y-z)\\ &\times\big[ e^{i(k_1+k_2)y-i(k'_1+k'_2)z}\\ &\qquad+e^{i(k_1-k'_1)y+i(k_2-k'_2)z}\\ &\qquad+e^{i(k_1-k'_2)y+i(k_2-k'_1)z} \big]. \end{aligned}
+\begin{aligned} \mathcal A_{fi}^{\mathrm{tree}} ={}&g^2\int(i\,d^4y)(i\,d^4z)\,\Delta(y-z)\\ &\times\big[ e^{i(k_1+k_2)y-i(k'_1+k'_2)z}\\ &\qquad+e^{i(k_1-k'_1)y+i(k_2-k'_2)z}\\ &\qquad+e^{i(k_1-k'_2)y+i(k_2-k'_1)z} \big]. \end{aligned}
 ```
 
 这时内部顶点仍是位置变量，所以它是混合表述，尚未完成所有内线的动量空间变换。
@@ -207,7 +207,7 @@ i\int d^4x\,e^{\pm ikx}(m^2-\partial_x^2)\Delta(x-y) =e^{\pm iky}.
 对其余两项做同样计算，得到
 
 ```math
-\boxed{ T_{fi}^{\rm tree}=g^2\left[ \frac1{(k_1+k_2)^2+m^2-i\epsilon} +\frac1{(k_1-k'_1)^2+m^2-i\epsilon} +\frac1{(k_1-k'_2)^2+m^2-i\epsilon} \right]+O(g^4). }
+\boxed{ T_{fi}^{\mathrm{tree}}=g^2\left[ \frac1{(k_1+k_2)^2+m^2-i\epsilon} +\frac1{(k_1-k'_1)^2+m^2-i\epsilon} +\frac1{(k_1-k'_2)^2+m^2-i\epsilon} \right]+O(g^4). }
 ```
 
 树级散射的三个动量空间图 
@@ -223,7 +223,7 @@ s=-(k_1+k_2)^2,\qquad t=-(k_1-k'_1)^2,\qquad u=-(k_1-k'_2)^2,
 则 $`s+t+u=4m^2`$，且
 
 ```math
-T_{fi}^{\rm tree}=g^2\left[\frac1{m^2-s-i\epsilon} +\frac1{m^2-t-i\epsilon}+\frac1{m^2-u-i\epsilon}\right].
+T_{fi}^{\mathrm{tree}}=g^2\left[\frac1{m^2-s-i\epsilon} +\frac1{m^2-t-i\epsilon}+\frac1{m^2-u-i\epsilon}\right].
 ```
 
 整体 δ 函数来自时空平移对称性，表示能量和三个方向的动量守恒。$`T`$ 不包含这个整体 δ 函数。
@@ -251,13 +251,13 @@ T_{fi}^{\rm tree}=g^2\left[\frac1{m^2-s-i\epsilon} +\frac1{m^2-t-i\epsilon}+\fra
 原稿第 6 页在 $`s`$ 道的左侧三次顶点处加入三角形回路。取三条圈内线动量为 $`\ell`$、$`k_1-\ell`$、$`k_2+\ell`$，与右侧顶点相连的内线为 $`P=k_1+k_2`$。该固定外腿图有 $`V=4,I=4,L=1,S_\Gamma=1`$，所以
 
 ```math
-iT_{\rm triangle}=(ig)^4\int\frac{d^4\ell}{(2\pi)^4} \Delta(\ell)\Delta(k_1-\ell)\Delta(k_2+\ell)\Delta(P).
+iT_{\mathrm{triangle}}=(ig)^4\int\frac{d^4\ell}{(2\pi)^4} \Delta(\ell)\Delta(k_1-\ell)\Delta(k_2+\ell)\Delta(P).
 ```
 
 等价地，
 
 ```math
-T_{\rm triangle}=g^4\int\frac{-i\,d^4\ell}{(2\pi)^4} \widehat\Delta(\ell)\widehat\Delta(k_1-\ell) \widehat\Delta(k_2+\ell)\widehat\Delta(P).
+T_{\mathrm{triangle}}=g^4\int\frac{-i\,d^4\ell}{(2\pi)^4} \widehat\Delta(\ell)\widehat\Delta(k_1-\ell) \widehat\Delta(k_2+\ell)\widehat\Delta(P).
 ```
 
 这只是 $`O(g^4)`$ 的一个图，并非该阶完整振幅；完整结果还包括其他道、其他圈图与所需反项。圈积分需按同一正则化和重整化约定解释。
@@ -346,7 +346,7 @@ LSZ 截肢后的单图贡献为
 
 ### 8.2 给七条内线逐一指定动量
 
-沿下列方向定义动量，传播子展开统一取 $`e^{ip(y_{\rm end}-y_{\rm start})}`$：
+沿下列方向定义动量，传播子展开统一取 $`e^{ip(y_{\mathrm{end}}-y_{\mathrm{start}})}`$：
 
 | 动量 | 方向 | 传播子的 Fourier 相位 |
 | --- | --- | --- |
@@ -488,7 +488,7 @@ Q_6=p_5+p_6-p_7=K,
 
 5. 除以固定外腿标号下的图对称因子 $`S_\Gamma`$。
 
-6. 外部粒子取 on-shell，外腿传播子已被 LSZ 截去。抽出整体 $`i(2\pi)^d\delta^{(d)}(\sum k_{\rm in}-\sum k_{\rm out})`$ 后，剩下的是 $`T_\Gamma`$。
+6. 外部粒子取 on-shell，外腿传播子已被 LSZ 截去。抽出整体 $`i(2\pi)^d\delta^{(d)}(\sum k_{\mathrm{in}}-\sum k_{\mathrm{out}})`$ 后，剩下的是 $`T_\Gamma`$。
 
 若已使用顶点守恒并单独抽出整体 δ 函数，直接计算的是
 

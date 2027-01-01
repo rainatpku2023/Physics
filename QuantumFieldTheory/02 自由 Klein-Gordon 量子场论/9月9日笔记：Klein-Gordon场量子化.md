@@ -194,7 +194,7 @@ C(x) = C_+ \int d\tilde{k} \left[ e^{i k \cdot x} - e^{-i k \cdot x} \right]
 完成坐标空间的具体积分可得：
 
 ```math
-C(x) = C_+ \operatorname{sgn}(x^0) \left[ i \omega_0 \theta(\tau^2) \frac{J_1(\omega_0 \tau)}{4\pi \tau}-\frac{i}{2\pi}\delta (\tau^2) \right]
+C(x) = C_+ \mathrm{sgn}(x^0) \left[ i \omega_0 \theta(\tau^2) \frac{J_1(\omega_0 \tau)}{4\pi \tau}-\frac{i}{2\pi}\delta (\tau^2) \right]
 ```
 
 其中 $`\tau = \sqrt{(x^0)^2 - |\mathbf{x}|^2}`$是固有时，$`J_1(z)`$ 是第一类 1 阶贝塞尔函数（Bessel function）：
@@ -241,7 +241,7 @@ J_1(z) = \frac{z}{2} - \frac{z^3}{16} + \frac{z^5}{384} - \cdots
 含有连续的阶梯函数与贝塞尔函数，项的形式为：
 
 ```math
-\frac{C_+ \operatorname{sgn}(-\epsilon)}{\epsilon} \left[ i \omega_0 \theta\left(\epsilon^2 - |\mathbf{x} - \mathbf{y}|^2\right) \frac{J_1\left(\omega_0 \sqrt{\epsilon^2 - |\mathbf{x} - \mathbf{y}|^2}\right)}{4\pi \sqrt{\epsilon^2 - |\mathbf{x} - \mathbf{y}|^2}} \right]
+\frac{C_+ \mathrm{sgn}(-\epsilon)}{\epsilon} \left[ i \omega_0 \theta\left(\epsilon^2 - |\mathbf{x} - \mathbf{y}|^2\right) \frac{J_1\left(\omega_0 \sqrt{\epsilon^2 - |\mathbf{x} - \mathbf{y}|^2}\right)}{4\pi \sqrt{\epsilon^2 - |\mathbf{x} - \mathbf{y}|^2}} \right]
 ```
 
 2. **光锥曲面上/边界贡献 (**$`\epsilon^2 = |\mathbf{x} - \mathbf{y}|^2`$**)**：  

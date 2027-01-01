@@ -8,7 +8,7 @@
 度规与四维动量：
 
 ```math
-\eta_{\mu\nu}=\operatorname{diag}(-1,+1,+1,+1), \qquad k^\mu=(\omega,\mathbf{k}), \qquad k_\mu=(-\omega,\mathbf{k}),
+\eta_{\mu\nu}=\mathrm{diag}(-1,+1,+1,+1), \qquad k^\mu=(\omega,\mathbf{k}), \qquad k_\mu=(-\omega,\mathbf{k}),
 ```
 
 ```math
@@ -84,19 +84,19 @@ C^\mu=-C^\nu C^\mu(C^\nu)^{-1}.
 两边取迹：
 
 ```math
-\operatorname{tr}C^\mu =-\operatorname{tr}\left(C^\nu C^\mu(C^\nu)^{-1}\right) =-\operatorname{tr}C^\mu.
+\mathrm{tr}\,C^\mu =-\mathrm{tr}\,\left(C^\nu C^\mu(C^\nu)^{-1}\right) =-\mathrm{tr}\,C^\mu.
 ```
 
 所以
 
 ```math
-\operatorname{tr}C^\mu=0.
+\mathrm{tr}\,C^\mu=0.
 ```
 
 从而
 
 ```math
-\operatorname{tr}K=0, \qquad K\equiv k_\mu C^\mu.
+\mathrm{tr}\,K=0, \qquad K\equiv k_\mu C^\mu.
 ```
 
 **化简理由**：取迹在相似变换下不变；$`C^\mu`$ 相似于 $`-C^\mu`$，故迹必须为零。
@@ -185,7 +185,7 @@ K^2 =k_\mu k_\nu\frac12\{C^\mu,C^\nu\} =k_\mu k_\nu\eta^{\mu\nu}I =k^2I.
 \lambda^2=k^2.
 ```
 
-设 $`s^2=k^2`$，则本征值只能是 $`+s`$ 或 $`-s`$。又由 0.2 节，$`\operatorname{tr}K=0`$，所以 $`+s`$ 与 $`-s`$ 的出现次数相等（按代数重数）；在四维空间中各出现两次。
+设 $`s^2=k^2`$，则本征值只能是 $`+s`$ 或 $`-s`$。又由 0.2 节，$`\mathrm{tr}\,K=0`$，所以 $`+s`$ 与 $`-s`$ 的出现次数相等（按代数重数）；在四维空间中各出现两次。
 
 于是
 
@@ -528,10 +528,10 @@ S^{\rho\sigma}-S'^{\rho\sigma}=bI.
 取迹：
 
 ```math
-\operatorname{tr}(S^{\rho\sigma}-S'^{\rho\sigma}) =b\operatorname{tr}I=4b.
+\mathrm{tr}(S^{\rho\sigma}-S'^{\rho\sigma}) =b\mathrm{tr}\,I=4b.
 ```
 
-若要求 $`\operatorname{tr}S^{\rho\sigma}=0`$（同理 $`\operatorname{tr}S'^{\rho\sigma}=0`$），则 $`b=0`$。
+若要求 $`\mathrm{tr}\,S^{\rho\sigma}=0`$（同理 $`\mathrm{tr}\,S'^{\rho\sigma}=0`$），则 $`b=0`$。
 
 **化简理由**：Schur 引理把“与所有 $`C^\mu`$ 对易的矩阵”限制为常数矩阵；迹条件用来固定这个常数。若不取迹为零，$`S`$ 可以加上 $`bI`$，但它只改变 $`D`$ 的整体相位，不改变物理。
 
@@ -647,7 +647,7 @@ S^{12}u_2 = \begin{pmatrix} 0\\ 0\\ \frac{i}{2}\cdot i\\ -\frac{i}{2}\cdot1 \end
 S^{12}(e_1+ie_2)=+\frac12(e_1+ie_2), \qquad S^{12}(e_3+ie_4)=-\frac12(e_3+ie_4).
 ```
 
-**化简理由**：$`u_1,u_2`$ 是 $`S^{12}`$ 的本征向量；在这组复基下，$`S^{12}`$ 是对角的 $`\operatorname{diag}(+\frac12,-\frac12)`$，即 $`\frac12\sigma_3`$。
+**化简理由**：$`u_1,u_2`$ 是 $`S^{12}`$ 的本征向量；在这组复基下，$`S^{12}`$ 是对角的 $`\mathrm{diag}(+\frac12,-\frac12)`$，即 $`\frac12\sigma_3`$。
 
 ### 6.3 从 $`S^{12}`$ 到 $`S^{ij}`$
 
@@ -989,10 +989,10 @@ S_R^{12}=-S_L^{12*}=-\frac12\sigma_3, \qquad S_R^{10}=-S_L^{10*}=+\frac{i}{2}\si
 | Majorana 方程乘 $`(C\partial-m)`$ | 交叉项 $`mC^\nu\partial_\nu-mC^\mu\partial_\mu`$ 抵消 | 哑指标改名，$`C^\mu`$ 常数 |
 | $`C^\nu C^\mu\partial_\nu\partial_\mu`$ | 换成 $`\frac12\{C^\mu,C^\nu\}\partial_\mu\partial_\nu`$ | $`\partial_\mu\partial_\nu`$ 对称 |
 | $`K^2`$ | $`k_\mu k_\nu C^\mu C^\nu\to k_\mu k_\nu\frac12\{C,C\}`$ | $`k_\mu k_\nu`$ 对称 |
-| 行列式 | 用本征值 $`\pm s`$ 各两次 | $`K^2=k^2I`$，$`\operatorname{tr}K=0`$ |
+| 行列式 | 用本征值 $`\pm s`$ 各两次 | $`K^2=k^2I`$，$`\mathrm{tr}\,K=0`$ |
 | 协变条件 | 插入 $`D^{-1}D`$，把 $`D`$ 提到左边 | $`D`$ 是常数矩阵，$`\partial`$ 只作用在 $`\phi`$ |
 | $`\theta^\mu{}_\nu C^\nu`$ | 把系数反对称化 | $`\theta`$ 反对称 |
-| $`S`$ 的迹 | 取 $`\operatorname{tr}S=0`$ | 去掉 Schur 引理允许的 $`bI`$ |
+| $`S`$ 的迹 | 取 $`\mathrm{tr}\,S=0`$ | 去掉 Schur 引理允许的 $`bI`$ |
 | Lorentz 代数 | 用 Jacobi 恒等式拆双重对易子 | $`[A,[B,C]]=[[A,B],C]+[B,[A,C]]`$ |
 | 轨道项 | 空间积分后为零 | 全导数 + 无穷远衰减 |
 | $`O_i`$ 的 $`J_3`$ | 用 $`S^{12}`$ 的本征值 $`\pm\frac12`$ | $`u_1,u_2`$ 是 $`S^{12}`$ 的本征向量 |

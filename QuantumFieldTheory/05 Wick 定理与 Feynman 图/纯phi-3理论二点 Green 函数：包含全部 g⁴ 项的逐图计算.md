@@ -6,7 +6,7 @@
 
 ## 1. 理论、传播子与计算对象
 
-沿用 $`\eta_{\mu\nu}=\operatorname{diag}(-,+,+,+)`$，取
+沿用 $`\eta_{\mu\nu}=\mathrm{diag}(-,+,+,+)`$，取
 
 ```math
 \mathcal L=-\frac12(\partial\varphi)^2-\frac12m^2\varphi^2+\frac g{3!}\varphi^3, \qquad \gamma=0.

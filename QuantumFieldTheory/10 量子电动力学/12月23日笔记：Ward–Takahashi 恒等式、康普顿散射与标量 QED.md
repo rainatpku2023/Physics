@@ -658,10 +658,10 @@ s=-(p+k)^2=m^2+2m\omega .
 \frac{r^3dr}{r^2\,r\,r}=\frac{dr}{r}.
 ```
 
-以下只演示对数的来源。以 $`\Lambda_{\rm soft}`$ 表示软区上界，用一个径向模型模拟调节后的积分，
+以下只演示对数的来源。以 $`\Lambda_{\mathrm{soft}}`$ 表示软区上界，用一个径向模型模拟调节后的积分，
 
 ```math
-\begin{aligned} \int_0^{\Lambda_{\rm soft}}\frac{r\,dr}{r^2+m_\gamma^2} &=\frac12\ln\frac{\Lambda_{\rm soft}^2+m_\gamma^2}{m_\gamma^2}\\ &\simeq\ln\frac{\Lambda_{\rm soft}}{m_\gamma} \quad (m_\gamma\ll\Lambda_{\rm soft}) . \end{aligned}
+\begin{aligned} \int_0^{\Lambda_{\mathrm{soft}}}\frac{r\,dr}{r^2+m_\gamma^2} &=\frac12\ln\frac{\Lambda_{\mathrm{soft}}^2+m_\gamma^2}{m_\gamma^2}\\ &\simeq\ln\frac{\Lambda_{\mathrm{soft}}}{m_\gamma} \quad (m_\gamma\ll\Lambda_{\mathrm{soft}}) . \end{aligned}
 ```
 
 这也解释了前一讲顶点计算里 $`\ln(m/m_\gamma)`$ 的来源。真实积分的系数还要由分子与角积分决定。
@@ -677,7 +677,7 @@ s=-(p+k)^2=m^2+2m\omega .
 设探测器分辨能量为 $`E_0`$，取 $`m_\gamma\ll E_0`$。实验上把未分辨的软光子也计入同一结果。例如测量康普顿散射，在树级截面之上的第一阶修正中，要合并虚修正与多发射一颗不可分辨光子的概率，
 
 ```math
-\begin{aligned} d\sigma_{\rm incl}(E_0) =d\sigma_{\rm Born}+\lim_{m_\gamma\to0^+}\Big[ &d\sigma_{\rm virt}(m_\gamma)\\ &+d\sigma_{\rm real}(\omega<E_0;m_\gamma)\Big] \end{aligned}
+\begin{aligned} d\sigma_{\mathrm{incl}}(E_0) =d\sigma_{\mathrm{Born}}+\lim_{m_\gamma\to0^+}\Big[ &d\sigma_{\mathrm{virt}}(m_\gamma)\\ &+d\sigma_{\mathrm{real}}(\omega<E_0;m_\gamma)\Big] \end{aligned}
 ```
 
 上式写到这一阶为止。对红外安全的测量，虚、实两项中依赖 $`\ln m_\gamma`$ 的部分抵消，可以留下对真实探测阈值 $`E_0`$ 的依赖。更高阶要按同一测量条件对多个不可分辨光子的末态求和。单独已经红外有限的量可直接取极限。
@@ -699,16 +699,16 @@ D_\ell=\ell^2+m^2-i\epsilon,\qquad D_{\ell+k}=(\ell+k)^2+m^2-i\epsilon .
 左边顶点给 $`e[\ell^\mu+(\ell+k)^\mu]`$，右边给 $`e[(\ell+k)^\nu+\ell^\nu]`$。标量圈无闭合费米圈的负号。两项分别为
 
 ```math
-\begin{aligned} \Pi_{\rm bub}^{\mu\nu}(k) &=\frac{+1}{1}\int[d\ell]\, \frac{e(2\ell+k)^\mu\,e(2\ell+k)^\nu}{D_{\ell+k}D_\ell},\\ \Pi_{\rm sg}^{\mu\nu}(k) &=\frac{+1}{1}\int[d\ell]\,\frac{-2e^2g^{\mu\nu}}{D_\ell}. \end{aligned}
+\begin{aligned} \Pi_{\mathrm{bub}}^{\mu\nu}(k) &=\frac{+1}{1}\int[d\ell]\, \frac{e(2\ell+k)^\mu\,e(2\ell+k)^\nu}{D_{\ell+k}D_\ell},\\ \Pi_{\mathrm{sg}}^{\mu\nu}(k) &=\frac{+1}{1}\int[d\ell]\,\frac{-2e^2g^{\mu\nu}}{D_\ell}. \end{aligned}
 ```
 
 相加即为手稿最后一页的式子，
 
 ```math
-\boxed{ \begin{aligned} \Pi^{\mu\nu}_{\rm 1\,loop}(k) =e^2\int\frac{-i\,d^4\ell}{(2\pi)^4} \left[ \frac{(2\ell+k)^\mu(2\ell+k)^\nu}{D_{\ell+k}D_\ell} -\frac{2g^{\mu\nu}}{D_\ell} \right]. \end{aligned}}
+\boxed{ \begin{aligned} \Pi^{\mu\nu}_{\mathrm{1\,loop}}(k) =e^2\int\frac{-i\,d^4\ell}{(2\pi)^4} \left[ \frac{(2\ell+k)^\mu(2\ell+k)^\nu}{D_{\ell+k}D_\ell} -\frac{2g^{\mu\nu}}{D_\ell} \right]. \end{aligned}}
 ```
 
-若只列纯电磁修正，$`\Pi^{\mu\nu}=\Pi_{\rm 1\,loop}^{\mu\nu}+O(e^4)`$。若 $`\lambda`$ 独立计阶，两圈起还可有 $`e^2\lambda`$ 等混合阶。常用 $`\lambda=O(e^2)`$ 的计法也能把这些项合入 $`O(e^4)`$。
+若只列纯电磁修正，$`\Pi^{\mu\nu}=\Pi_{\mathrm{1\,loop}}^{\mu\nu}+O(e^4)`$。若 $`\lambda`$ 独立计阶，两圈起还可有 $`e^2\lambda`$ 等混合阶。常用 $`\lambda=O(e^2)`$ 的计法也能把这些项合入 $`O(e^4)`$。
 
 ### 9.2　为什么两个对称因子都是 1？
 
@@ -735,19 +735,19 @@ k_\mu(2\ell+k)^\mu=2\ell\cdot k+k^2 =D_{\ell+k}-D_\ell .
 用它消去一个分母，
 
 ```math
-\begin{aligned} k_\mu\Pi_{\rm bub}^{\mu\nu} &=e^2\int[d\ell]\,(2\ell+k)^\nu \left(\frac1{D_\ell}-\frac1{D_{\ell+k}}\right)\\ &=e^2\int[d\ell]\,\frac{(2\ell+k)^\nu}{D_\ell} -e^2\int[dr]\,\frac{(2r-k)^\nu}{D_r}. \end{aligned}
+\begin{aligned} k_\mu\Pi_{\mathrm{bub}}^{\mu\nu} &=e^2\int[d\ell]\,(2\ell+k)^\nu \left(\frac1{D_\ell}-\frac1{D_{\ell+k}}\right)\\ &=e^2\int[d\ell]\,\frac{(2\ell+k)^\nu}{D_\ell} -e^2\int[dr]\,\frac{(2r-k)^\nu}{D_r}. \end{aligned}
 ```
 
 第二项令 $`r=\ell+k`$，所以分子 $`2\ell+k=2r-k`$。把哑变量重新记为 $`\ell`$，
 
 ```math
-\begin{aligned} k_\mu\Pi_{\rm bub}^{\mu\nu} &=e^2\int[d\ell]\, \frac{(2\ell+k)^\nu-(2\ell-k)^\nu}{D_\ell}\\ &=2e^2 k^\nu\int[d\ell]\,\frac1{D_\ell},\\ k_\mu\Pi_{\rm sg}^{\mu\nu} &=-2e^2 k^\nu\int[d\ell]\,\frac1{D_\ell}. \end{aligned}
+\begin{aligned} k_\mu\Pi_{\mathrm{bub}}^{\mu\nu} &=e^2\int[d\ell]\, \frac{(2\ell+k)^\nu-(2\ell-k)^\nu}{D_\ell}\\ &=2e^2 k^\nu\int[d\ell]\,\frac1{D_\ell},\\ k_\mu\Pi_{\mathrm{sg}}^{\mu\nu} &=-2e^2 k^\nu\int[d\ell]\,\frac1{D_\ell}. \end{aligned}
 ```
 
 因此
 
 ```math
-\boxed{k_\mu(\Pi_{\rm bub}^{\mu\nu}+\Pi_{\rm sg}^{\mu\nu})=0 .}
+\boxed{k_\mu(\Pi_{\mathrm{bub}}^{\mu\nu}+\Pi_{\mathrm{sg}}^{\mu\nu})=0 .}
 ```
 
 这也逐项检验了手稿中的负号、系数 $`2`$ 和两个对称因子。接触图没有外动量流过标量圈，但它恰好消掉泡图收缩后留下的局域项。若直接平移带硬截断的发散积分，积分区域的边界也会改变，不能略过这个条件。

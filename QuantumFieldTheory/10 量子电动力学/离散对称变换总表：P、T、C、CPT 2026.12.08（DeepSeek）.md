@@ -36,13 +36,13 @@ S^{\mu\nu} = -\frac{i}{4}[C^\mu,C^\nu].
 空间反演：
 
 ```math
-Px=(t,-\vec x), \qquad P^\mu{}_\nu = \operatorname{diag}(1,-1,-1,-1)^\mu{}_\nu.
+Px=(t,-\vec x), \qquad P^\mu{}_\nu = \mathrm{diag}(1,-1,-1,-1)^\mu{}_\nu.
 ```
 
 时间反演：
 
 ```math
-Tx=(-t,\vec x), \qquad T^\mu{}_\nu = \operatorname{diag}(-1,1,1,1)^\mu{}_\nu.
+Tx=(-t,\vec x), \qquad T^\mu{}_\nu = \mathrm{diag}(-1,1,1,1)^\mu{}_\nu.
 ```
 
 CPT：
